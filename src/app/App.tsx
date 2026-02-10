@@ -7,7 +7,6 @@ import {
   Globe,
   Briefcase,
 } from "lucide-react";
-import profileImage from "../resources/Me.jpg";
 
 export default function App() {
   return (
